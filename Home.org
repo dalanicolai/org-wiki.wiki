@@ -1,5 +1,14 @@
 Welcome to the org-wiki wiki!
 
-Here comes a TODO list where each item can probably be seen as a small subproject or a single commit.
+Here follows a TODO list where each item can probably be seen as a small subproject or a single commit.
 
 * TODO TODO
+  - [ ] update =org-wiki-new-page= command (repair original functionality of inserting link at point)
+  - [ ] extend =hydra-org-wiki=
+  - [ ] create/modify add new subpage command
+  - [ ] finish [[https://github.com/toshism/org-super-links][org-super-links]] integration
+  - [ ] remove redundant code/functions (e.g. update/remove org-wiki-search)
+  - [ ] update README
+  - [ ] fix links (url part)
+  - [ ] replace python server by httpd-server (skewer/impatient mode)
+  - [ ] create org-publish project list that uses [[https://gitlab.com/flonic/org-blog][ox-bulma]]
