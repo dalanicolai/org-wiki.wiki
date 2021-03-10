@@ -5,10 +5,12 @@ Here follows a TODO list where each item can probably be seen as a small subproj
 * TODO TODO
   - [ ] update =org-wiki-new-page= command (repair original functionality of inserting link at point)
   - [ ] extend =hydra-org-wiki=
-  - [ ] create/modify add new subpage command
+  - [X] create/modify add new subpage command
   - [ ] finish [[https://github.com/toshism/org-super-links][org-super-links]] integration
   - [ ] remove redundant code/functions (e.g. update/remove org-wiki-search)
   - [ ] update README
-  - [ ] fix links (url part)
+  - [X] fix links (url part)
+  - [ ] create/finish move page command
+  - [ ] check difference =org-wiki--list-all-pages=, =org-wiki--list-pages= and =org-wiki--page-list=
   - [ ] replace python server by httpd-server (skewer/impatient mode)
   - [ ] create org-publish project list that uses [[https://gitlab.com/flonic/org-blog][ox-bulma]]
